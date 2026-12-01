@@ -1,0 +1,11 @@
+node_modules/
+dist/
+test-results/
+/output/
+/outputs/
+/.agents/
+/.codex/
+/.aws/
+.env
+.env.*
+*.local
